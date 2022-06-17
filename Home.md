@@ -222,15 +222,77 @@ The type of operator evaluates to `"number"`, `"string"`, or `"boolean"` if its 
 While writing a program, there may be a situation when you need to adopt one out of a given set of paths. In such cases, you need to use conditional statements that allow your program to make correct decisions and perform right actions.
 
 JavaScript - if...else Statement
-JavaScript supports conditional statements which are used to perform different actions based on different conditions. Here we will explain the if..else statement.
-if statement
-The if statement is the fundamental control statement that allows JavaScript to make decisions and execute statements conditionally.
-The 'if...else' statement is the next form of control statement that allows JavaScript to execute statements in a more controlled way.
-The if...else if... statement is an advanced form of if…else that allows JavaScript to make a correct decision out of several conditions.
+<br>JavaScript supports conditional statements which are used to perform different actions based on different conditions. Here we will explain the if..else statement.
+<br>if statement
+<br>The `if statement` is the fundamental control statement that allows JavaScript to make decisions and execute statements conditionally.
+<br>The 'if...else' statement is the next form of control statement that allows JavaScript to execute statements in a more controlled way.
+<br>The `if...else if...` statement is an advanced form of if…else that allows JavaScript to make a correct decision out of several conditions.
 
 The objective of a switch statement is to give an expression to evaluate and several different statements to execute based on the value of the expression. The interpreter checks each case against the value of the expression until a match is found. If nothing matches, a default condition will be used.
-The break statements indicate the end of a particular case. If they were omitted, the interpreter would continue executing each statement in each of the following cases.
+<br>The break statements indicate the end of a particular case. If they were omitted, the interpreter would continue executing each statement in each of the following cases.
 We will explain break statement in Loop Control chapter.
+
+The 'for' loop is the most compact form of looping. It includes the following three important parts −
+<br>The loop initialization where we initialize our counter to a starting value. The initialization statement is executed before the loop begins.
+<br>The test statement which will test if a given condition is true or not. If the condition is true, then the code given inside the loop will be executed, otherwise the control will come out of the loop.
+<br>The iteration statement where you can increase or decrease your counter.
+
+The for...in loop is used to loop through an object's properties. As we have not discussed Objects yet, you may not feel comfortable with this loop. But once you understand how objects behave in JavaScript, you will find this loop very useful.
+<br>JavaScript provides full control to handle loops and switch statements. There may be a situation when you need to come out of a loop without reaching its bottom. There may also be a situation when you want to skip a part of your code block and start the next iteration of the loop.
+<br>To handle all such situations, JavaScript provides break and continue statements. These statements are used to immediately come out of any loop or to start the next iteration of any loop respectively.
+<br>The break Statement
+<br>The break statement, which was briefly introduced with the switch statement, is used to exit a loop early, breaking out of the enclosing curly braces.
+
+A function is a group of reusable code which can be called anywhere in your program. This eliminates the need of writing the same code again and again. It helps programmers in writing modular codes. Functions allow a programmer to divide a big program into a number of small and manageable functions.
+<br>Like any other advanced programming language, JavaScript also supports all the features necessary to write modular code using functions. You must have seen functions like alert() and write() in the earlier chapters. We were using these functions again and again, but they had been written in core JavaScript only once.
+<br>JavaScript allows us to write our own functions as well. This section explains how to write your own functions in JavaScript.
+<br>Function Definition
+<br>Before we use a function, we need to define it. The most common way to define a function in JavaScript is by using the function keyword, followed by a unique function name, a list of parameters (that might be empty), and a statement block surrounded by curly braces.
+
+JavaScript Events
+<br>JavaScript's interaction with HTML is handled through events that occur when the user or the browser manipulates a page.
+<br>`onclick Event Type`
+<br>This is the most frequently used event type which occurs when a user clicks the left button of his mouse. You can put your validation, warning etc., against this event type.
+<br>`onsubmit Event Type`
+<br>onsubmit is an event that occurs when you try to submit a form. You can put your form validation against this event type.
+<br>`onmouseover and onmouseout`
+<br>These two event types will help you create nice effects with images or even with text as well. The onmouseover event triggers when you bring your mouse over any element and the onmouseout triggers when you move your mouse out from that element. Try the following example.
+
+Java Cookies are a plain text data record of 5 variable-length fields −
+<br>`Expires` − The date the cookie will expire. If this is blank, the cookie will expire when the visitor quits the browser.
+<br>`Domain` − The domain name of your site.
+<br>`Path` − The path to the directory or web page that set the cookie. This may be blank if you want to retrieve the cookie from any directory or page.
+<br>`Secure` − If this field contains the word "secure", then the cookie may only be retrieved with a secure server. If this field is blank, no such restriction exists.
+<br>`Name=Value` − Cookies are set and retrieved in the form of key-value pairs
+
+<br>JavaScript is an Object Oriented Programming (OOP) language. A programming language can be called object-oriented if it provides four basic capabilities to developers −
+`Encapsulation` − the capability to store related information, whether data or methods, together in an object.
+`Aggregation` − the capability to store one object inside another object.
+`Inheritance` − the capability of a class to rely upon another class (or number of classes) for some of its properties and methods.
+`Polymorphism` − the capability to write one function or method that works in a variety of different ways.
+
+Java Number
+<br>The Number object represents numerical date, either integers or floating-point numbers. In general, you do not need to worry about Number objects because the browser automatically converts number literals to instances of the number class.
+<br>The Boolean object represents two values, either "true" or "false". If value parameter is omitted or is 0, -0, null, false, NaN, undefined, or the empty string (""), the object has an initial value of false.
+<br>The String object lets you work with a series of characters; it wraps Javascript's string primitive data type with a number of helper methods.1
+
+The Array object lets you store multiple values in a single variable. It stores a fixed-size sequential collection of elements of the same type. An array is used to store a collection of data, but it is often more useful to think of an array as a collection of variables of the same type.
+
+The Date object is a datatype built into the JavaScript language. Date objects are created with the new Date( ) as shown below.
+<br>Once a Date object is created, a number of methods allow you to operate on it. Most methods simply allow you to get and set the year, month, day, hour, minute, second, and millisecond fields of the object, using either local time or UTC (universal, or GMT) time.
+
+The math object provides you properties and methods for mathematical constants and functions. Unlike other global objects, Math is not a constructor. All the properties and methods of Math are static and can be called by using Math as an object without creating it.
+
+A regular expression is an object that describes a pattern of characters.
+The JavaScript RegExp class represents regular expressions, and both String and RegExp define methods that use regular expressions to perform powerful pattern-matching and search-and-replace functions on text.
+`pattern` − A string that specifies the pattern of the regular expression or another regular expression.
+`attributes` − An optional string containing any of the "g", "i", and "m" attributes that specify global, case-insensitive, and multi-line matches, respectively.
+
+The way a document content is accessed and modified is called the Document Object Model, or DOM. The Objects are organized in a hierarchy. This hierarchical structure applies to the organization of objects in a Web document.
+<br>`Window object` − Top of the hierarchy. It is the outmost element of the object hierarchy.
+<br>`Document object` − Each HTML document that gets loaded into a window becomes a document object. The document contains the contents of the page.
+<br>`Form object `− Everything enclosed in the `form` tags sets the form object.
+<br>`Form control elements` − The form object contains all the elements defined for that object such as text fields, buttons, radio buttons, and checkboxes.
 
 
 
