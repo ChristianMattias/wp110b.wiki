@@ -70,6 +70,32 @@ The center class is used to center-align elements
 <br>Displays elements as block elements on mobile devices
 <br>`btn` A rectangular button with a shadow hover effect.
 <br>Default color is black.
+<br>The CSS height and width properties are used to set the height and width of an element.
+<br>Text Color
+<br>The color property is used to set the color of the text. The color is specified by:
+`a color name - like "red"`
+`a HEX value - like "#ff0000"`
+`an RGB value - like "rgb(255,0,0)"`
+
+The font-family property should hold several font names as a "fallback" system, to ensure maximum compatibility between browsers/operating systems. Start with the font you want, and end with a generic family (to let the browser pick a similar font in the generic family, if no other fonts are available). The font names should be separated with comma. Read more about fallback fonts in the [next chapter]
+<br>The font-style property is mostly used to specify italic text.
+This property has three values:
+<br>`normal` - The text is shown normally
+<br>`italic` - The text is shown in italics
+<br>`oblique` - The text is "leaning" (oblique is very similar to italic, but less supported)
+<br>Font Size
+<br>The font-size property sets the size of the text.
+<br>Being able to manage the text size is important in web design. However, you should not use font size adjustments to make paragraphs look like headings, or headings look like paragraphs.
+<br>Always use the proper HTML tags, like <h1> - <h6> for headings and <p> for paragraphs.
+The font-size value can be an absolute, or relative size.
+
+How To Add Icons
+The simplest way to add an icon to your HTML page, is with an icon library, such as Font Awesome.
+Add the name of the specified icon class to any inline HTML element (like <i> or <span>).
+All the icons in the icon libraries below, are scalable vectors that can be customized with CSS (size, color, shadow, etc.)
+
+
+
 
 ## Javascript
 JavaScript is a scripting language, which is a language that does not require a compiler to run it but only with an interpreter. There is no need for a compilation process in order for the program to run. The Netscape Navigator and Internet Explorer web browsers are examples of one of the many interpreters because both browsers are equipped with a JavaScript Interpreter. But not all web browsers can be a javascript interpreter because not necessarily all browser is equipped with a JavaScript interpreter.
